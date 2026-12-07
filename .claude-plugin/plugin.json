@@ -1,0 +1,20 @@
+{
+  "name": "unattended-stop",
+  "version": "0.1.0",
+  "description": "Dismisses an unanswered AskUserQuestion dialog as \"User failed to answer\" after a time limit, with a countdown in the status line.",
+  "author": { "name": "Isabel Maskrey" },
+  "homepage": "https://github.com/isabel-nh/claude-unattended-stop",
+  "repository": "https://github.com/isabel-nh/claude-unattended-stop",
+  "documentationUrl": "https://github.com/isabel-nh/claude-unattended-stop#readme",
+  "supportUrl": "https://github.com/isabel-nh/claude-unattended-stop/issues",
+  "license": "CC0-1.0",
+  "keywords": ["AskUserQuestion", "timeout", "unattended", "mod"],
+  "userConfig": {
+    "timeoutSeconds": {
+      "type": "number",
+      "title": "Answer time limit (seconds)",
+      "description": "Seconds an AskUserQuestion dialog waits for an answer. After this time the mod closes the dialog and tells the model \"User failed to answer\". A value of 0 or less uses the default of 300.",
+      "default": 300
+    }
+  }
+}
